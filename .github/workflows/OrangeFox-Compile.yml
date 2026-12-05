@@ -112,9 +112,8 @@ jobs:
       uses: softprops/action-gh-release@v2
       with:
           files: |
-            OrangeFox/fox_12.1/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/recovery.img
-            OrangeFox/fox_12.1/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/OrangeFox*.img
-            OrangeFox/fox_12.1/out/target/product/${{ github.event.inputs.DEVICE_NAME }}/OrangeFox*.zip
+            OrangeFox/fox_12.1/out/target/product/gta9wifi/target/product/gta9wifi/OrangeFox*.img
+            OrangeFox/fox_12.1/out/target/product/gta9wifi/target/product/gta9wifi/OrangeFox*.zip
         name: OrangeFox Recovery for ${{ inputs.DEVICE_NAME }} // ${{ env.BUILD_DATE }}
         tag_name: ${{ github.run_id }}
         body: |
